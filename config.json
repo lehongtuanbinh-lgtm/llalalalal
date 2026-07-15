@@ -1,0 +1,7 @@
+{
+  "BOT_TOKEN": "8952833133:AAF2aaU9m_S1nlrcSMmzLZH-yZkORDbtQgk",
+  "ADMIN_ID": 7833803456,
+  "TIMEZONE": "Asia/Ho_Chi_Minh",
+  "USERS_FILE": "./activated_users.json",
+  "HISTORY_FILE": "./prediction_history.json"
+}

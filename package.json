@@ -1,0 +1,20 @@
+{
+  "name": "hash-tai-xiu-vip",
+  "version": "3.0.0-supervip",
+  "description": "Bot Telegram phân tích Hash dự đoán Tài Xỉu - Nâng cấp Siêu VIP",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "@grammyjs/types": "^3.14.0",
+    "crypto-js": "^4.2.0",
+    "grammy": "^1.30.0",
+    "moment-timezone": "^0.5.45",
+    "mathjs": "^12.4.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
